@@ -94,3 +94,75 @@ body {
 .timer-btn:active {
   transform: scale(0.95);
 }
+
+.exchange-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+}
+
+.exchange-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.exchange-date {
+  margin-top: auto;
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+}
+
+.exchange-date.stale {
+  color: #dc3545;
+}
+
+.exchange-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.exchange-currency {
+  min-width: 56px;
+  padding: 8px 12px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 28px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.exchange-currency:hover {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.exchange-currency.is-base {
+  border-color: #ff8c00;
+  font-weight: 700;
+}
+
+.exchange-value {
+  width: 120px;
+  padding: 8px 12px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 24px;
+  font-family: var(--mono);
+  text-align: center;
+  outline: none;
+  border-color: #999;
+}

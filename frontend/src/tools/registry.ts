@@ -1,4 +1,5 @@
 import Timer from './Timer'
+import ExchangeRate from './ExchangeRate'
 
 export interface ToolDefinition {
   component: React.ComponentType<any>
@@ -11,6 +12,11 @@ export const TOOL_REGISTRY: Record<string, ToolDefinition> = {
     component: Timer,
     defaultState: {},
     icon: '⏱',
+  },
+  exchangeRate: {
+    component: ExchangeRate,
+    defaultState: {},
+    icon: '💱',
   },
 }
 
