@@ -1,0 +1,44 @@
+.tool-slot {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  min-width: 280px;
+}
+
+.tool-slot.empty {
+  border: 2px dashed #ccc;
+  background: transparent;
+}
+
+.slot-delete {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.tool-slot:hover .slot-delete {
+  opacity: 1;
+}
+
+.slot-delete:hover {
+  background: rgba(220, 53, 69, 0.9);
+}

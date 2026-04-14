@@ -1,0 +1,96 @@
+:root {
+  --mono: ui-monospace, Consolas, monospace;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--mono);
+}
+
+body {
+  margin: 0;
+  background-color: #f5f0e6;
+  color: #000;
+}
+
+.app-main {
+  margin-left: 60px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.timer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.timer-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 72px;
+  font-family: var(--mono);
+  font-weight: 600;
+}
+
+.timer-input {
+  width: 100px;
+  height: 100px;
+  text-align: center;
+  font-size: 72px;
+  font-family: var(--mono);
+  font-weight: 600;
+  border: 3px solid #ff8c00;
+  border-radius: 12px;
+  background: #fff;
+  outline: none;
+}
+
+.timer-input.active {
+  border-color: #ff8c00;
+}
+
+.timer-input.disabled {
+  border-color: #999;
+  background: #fff;
+}
+
+.timer-input:disabled {
+  cursor: not-allowed;
+}
+
+.timer-separator {
+  font-weight: 600;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 16px;
+}
+
+.timer-btn {
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ff8c00;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s;
+}
+
+.timer-btn:hover {
+  transform: scale(1.05);
+}
+
+.timer-btn:active {
+  transform: scale(0.95);
+}
